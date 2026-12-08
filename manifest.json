@@ -1,0 +1,18 @@
+{
+  "short_name": "Qué Hay",
+  "name": "Qué Hay - Mi Heladera y Menú",
+  "description": "Gestiona tu heladera, arma tu menú semanal y genera tu lista de compras.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#FAF9F6",
+  "theme_color": "#52796F",
+  "display": "standalone",
+  "orientation": "portrait"
+}
